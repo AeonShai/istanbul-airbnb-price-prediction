@@ -1,0 +1,103 @@
+sutun	varlik	rol	tur	kaynak	not
+id	İlan	anahtar	kimlik		ilan kimliği; eğitim/test listesinde kullanılır
+listing_url	İlan	kimlik	metin		
+scrape_id	Kazıma	meta	kimlik		tek değerli
+last_scraped	Kazıma	meta	tarih		
+source	Kazıma	meta	kategorik		tek değerli
+name	İlan	metin	metin		ilan başlığı; şimdilik modele girmiyor
+description	İlan	metin	metin		ilan açıklaması; şimdilik modele girmiyor
+neighborhood_overview	Konum	bos	metin		bu sürümde tamamen boş
+picture_url	İlan	kimlik	metin		
+host_id	Ev sahibi	grup	kimlik		eğitim/test bölmesi bu anahtarla yapılır
+host_url	Ev sahibi	kimlik	metin		
+host_profile_id	Ev sahibi	kimlik	kimlik		
+host_profile_url	Ev sahibi	kimlik	metin		
+host_name	Ev sahibi	kimlik	metin		kişisel bilgi
+host_since	Ev sahibi	bos	tarih		bu sürümde tamamen boş; yerine hosts_time_as_* geldi
+hosts_time_as_user_years	Ev sahibi	kaynak	sayisal		user_tenure_months için
+hosts_time_as_user_months	Ev sahibi	kaynak	sayisal		user_tenure_months için
+hosts_time_as_host_years	Ev sahibi	kaynak	sayisal		host_tenure_months için
+hosts_time_as_host_months	Ev sahibi	kaynak	sayisal		host_tenure_months için
+host_location	Ev sahibi	metin	metin		
+host_about	Ev sahibi	metin	metin		
+host_response_time	Ev sahibi	bos	kategorik		bu sürümde tamamen boş
+host_response_rate	Ev sahibi	bos	sayisal		bu sürümde tamamen boş
+host_acceptance_rate	Ev sahibi	bos	sayisal		bu sürümde tamamen boş
+host_is_superhost	Ev sahibi	ozellik	ikili		
+host_thumbnail_url	Ev sahibi	kimlik	metin		ayrıca tamamen boş
+host_picture_url	Ev sahibi	kimlik	metin		
+host_neighbourhood	Ev sahibi	bos	kategorik		bu sürümde tamamen boş
+host_listings_count	Ev sahibi	ozellik	sayisal		Airbnb'nin hesabı; yöntemi bilinmiyor
+host_total_listings_count	Ev sahibi	bos	sayisal		bu sürümde tamamen boş
+host_verifications	Ev sahibi	bos	liste		bu sürümde tamamen boş
+host_has_profile_pic	Ev sahibi	ozellik	ikili		
+host_identity_verified	Ev sahibi	ozellik	ikili		
+neighbourhood	Konum	bos	kategorik		bu sürümde tamamen boş
+neighbourhood_cleansed	Konum	ozellik	kategorik		39 ilçe; koordinattan hesaplanmış
+neighbourhood_group_cleansed	Konum	bos	kategorik		bu sürümde tamamen boş
+latitude	Konum	ozellik	sayisal		Airbnb konumu 0-150 m kaydırıyor
+longitude	Konum	ozellik	sayisal		Airbnb konumu 0-150 m kaydırıyor
+property_type	İlan	ozellik	kategorik		
+room_type	İlan	ozellik	kategorik		
+accommodates	İlan	ozellik	sayisal		
+bathrooms	İlan	bos	sayisal		bu sürümde tamamen boş; bathrooms_text kullanılıyor
+bathrooms_text	İlan	kaynak	metin		bath_count ve bath_shared için
+bedrooms	İlan	ozellik	sayisal		
+beds	İlan	ozellik	sayisal		
+amenities	İlan	kaynak	liste		amenities_list için
+price	İlan	baglam	sayisal		misafirin gördüğü, indirim sonrası gecelik fiyat; hedef değil
+price_quote_checkin_date	Fiyat teklifi	kaynak	tarih		teklif_gece için
+price_quote_checkout_date	Fiyat teklifi	kaynak	tarih		teklif_gece için
+price_quote_total_price	Fiyat teklifi	sizinti	sayisal		price x teklif gecesi
+price_quote_price_per_night	Fiyat teklifi	sizinti	sayisal		price ile birebir aynı
+price_quote_raw	Fiyat teklifi	sizinti	metin		fiyatı içeren JSON; teklif_aylik, liste_fiyati ve indirim_orani için okunur
+minimum_nights	Takvim	ozellik	sayisal		
+maximum_nights	Takvim	ozellik	sayisal		
+minimum_minimum_nights	Takvim	ozellik	sayisal		
+maximum_minimum_nights	Takvim	ozellik	sayisal		
+minimum_maximum_nights	Takvim	ozellik	sayisal		
+maximum_maximum_nights	Takvim	ozellik	sayisal		
+minimum_nights_avg_ntm	Takvim	ozellik	sayisal		
+maximum_nights_avg_ntm	Takvim	ozellik	sayisal		
+calendar_updated	Takvim	bos	metin		bu sürümde tamamen boş
+has_availability	Takvim	bos	ikili		kapsamdaki ilanların %99,98'inde 't', 3 ilanda boş; bilgi taşımıyor
+availability_30	Takvim	ozellik	sayisal		Airbnb dolu geceyle kapalı geceyi ayırmıyor
+availability_60	Takvim	ozellik	sayisal		Airbnb dolu geceyle kapalı geceyi ayırmıyor
+availability_90	Takvim	ozellik	sayisal		Airbnb dolu geceyle kapalı geceyi ayırmıyor
+availability_365	Takvim	ozellik	sayisal		Airbnb dolu geceyle kapalı geceyi ayırmıyor
+calendar_last_scraped	Kazıma	meta	tarih		
+number_of_reviews	Yorumlar	ozellik	sayisal		
+number_of_reviews_ltm	Yorumlar	ozellik	sayisal		son 12 ay
+number_of_reviews_l30d	Yorumlar	ozellik	sayisal		son 30 gün
+availability_eoy	Takvim	ozellik	sayisal		veri sözlüğünde yok
+number_of_reviews_ly	Yorumlar	ozellik	sayisal		veri sözlüğünde yok
+estimated_occupancy_l365d	Inside Airbnb tahmini	ozellik	sayisal		yorum sayısından tahmin (San Francisco modeli); veri sözlüğünde yok
+estimated_revenue_l365d	Inside Airbnb tahmini	sizinti	sayisal		price x estimated_occupancy_l365d
+first_review	Yorumlar	kaynak	tarih		days_since_first_review için
+last_review	Yorumlar	kaynak	tarih		days_since_last_review için
+review_scores_rating	Yorumlar	ozellik	sayisal		hiç yorumu olmayan ilanda boş
+review_scores_accuracy	Yorumlar	ozellik	sayisal		hiç yorumu olmayan ilanda boş
+review_scores_cleanliness	Yorumlar	ozellik	sayisal		hiç yorumu olmayan ilanda boş
+review_scores_checkin	Yorumlar	ozellik	sayisal		hiç yorumu olmayan ilanda boş
+review_scores_communication	Yorumlar	ozellik	sayisal		hiç yorumu olmayan ilanda boş
+review_scores_location	Yorumlar	ozellik	sayisal		hiç yorumu olmayan ilanda boş
+review_scores_value	Yorumlar	ozellik	sayisal		hiç yorumu olmayan ilanda boş
+license	İlan	kaynak	metin		license_type için
+instant_bookable	İlan	bos	ikili		bu sürümde tamamen boş
+calculated_host_listings_count	Ev sahibi	ozellik	sayisal		bu veri dökümünde sayılmış
+calculated_host_listings_count_entire_homes	Ev sahibi	ozellik	sayisal		bu veri dökümünde sayılmış
+calculated_host_listings_count_private_rooms	Ev sahibi	ozellik	sayisal		bu veri dökümünde sayılmış
+calculated_host_listings_count_shared_rooms	Ev sahibi	ozellik	sayisal		bu veri dökümünde sayılmış
+reviews_per_month	Yorumlar	ozellik	sayisal		
+host_tenure_months	Ev sahibi	ozellik	sayisal	hosts_time_as_host_years,hosts_time_as_host_months	yıl x 12 + ay
+user_tenure_months	Ev sahibi	ozellik	sayisal	hosts_time_as_user_years,hosts_time_as_user_months	yıl x 12 + ay
+days_since_first_review	Yorumlar	ozellik	sayisal	first_review	veri tarihine gün farkı
+days_since_last_review	Yorumlar	ozellik	sayisal	last_review	veri tarihine gün farkı
+bath_count	İlan	ozellik	sayisal	bathrooms_text	metindeki sayı; half-bath = 0,5
+bath_shared	İlan	ozellik	ikili	bathrooms_text	metinde shared geçiyor mu
+amenities_list	İlan	ozellik	liste	amenities	özellik mühendisliği adımında açılacak
+license_type	İlan	ozellik	kategorik	license	yok / muaf / gayrimenkul_degil / kayitli
+teklif_gece	Fiyat teklifi	baglam	sayisal	price_quote_checkin_date,price_quote_checkout_date	fiyatın kaç gecelik teklif üzerinden hesaplandığı
+teklif_aylik	Fiyat teklifi	baglam	ikili	price_quote_raw	teklifte aylık fiyatlandırma uygulanmış mı
+liste_fiyati	İlan	hedef	sayisal	price_quote_raw,price_quote_checkin_date,price_quote_checkout_date	indirim öncesi gecelik fiyat (TL) = teklifteki ara toplam / gece sayısı
+indirim_orani	Fiyat teklifi	baglam	sayisal	price_quote_raw	teklifteki indirim / ara toplam

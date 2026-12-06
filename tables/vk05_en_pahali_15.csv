@@ -1,0 +1,16 @@
+﻿liste_fiyati,goreli_fiyat,room_type,property_type,accommodates,bedrooms,neighbourhood_cleansed,number_of_reviews,availability_365
+500000.0,149.47683109118086,Entire home/apt,Entire home,2,1.0,Beyoglu,0,365
+491750.97,76.78860610801992,Entire home/apt,Entire serviced apartment,5,2.0,Sisli,17,267
+426576.6,82.31907047292643,Entire home/apt,Entire rental unit,4,1.0,Eyup,0,304
+380681.0,73.46231853013997,Entire home/apt,Entire rental unit,4,1.0,Eyup,0,344
+374615.19,93.6537975,Private room,Room in hotel,3,1.0,Fatih,5,346
+156390.52,39.097629999999995,Private room,Room in hotel,3,0.0,Fatih,0,359
+129334.41,15.84359844325691,Entire home/apt,Entire serviced apartment,7,3.0,Sisli,7,90
+117533.98,12.704824167426034,Hotel room,Room in hotel,4,1.0,Sisli,0,183
+117533.98,12.704824167426034,Hotel room,Room in hotel,4,1.0,Sisli,0,183
+117194.03,26.585883356434586,Entire home/apt,Entire rental unit,3,1.0,Beyoglu,0,363
+103623.62,5.922090821651396,Entire home/apt,Entire home,14,6.0,Beyoglu,11,206
+100616.07,22.82511405062918,Entire home/apt,Entire home,3,1.0,Sisli,7,353
+100536.42,12.315815005477837,Entire home/apt,Entire serviced apartment,7,3.0,Silivri,1,365
+100536.42,12.315815005477837,Entire home/apt,Entire serviced apartment,7,3.0,Silivri,0,365
+100000.0,10.253562920860693,Entire home/apt,Boat,8,2.0,Besiktas,0,365

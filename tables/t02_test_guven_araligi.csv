@@ -1,0 +1,7 @@
+﻿metrik,deger,alt_%95,ust_%95,yontem
+rmse_log,0.38841685092603245,0.35622224709006667,0.4250664614017221,"ev sahibi kümeli bootstrap, 2000 tekrar, 684 ev sahibi"
+mae_tl,2051.203831604043,1708.331239959373,2540.883020465831,"ev sahibi kümeli bootstrap, 2000 tekrar, 684 ev sahibi"
+mdape,0.20694238570591916,0.19142372931848267,0.22298776380097762,"ev sahibi kümeli bootstrap, 2000 tekrar, 684 ev sahibi"
+r2_log,0.6164169319155239,0.5540106087567824,0.6641781523333746,"ev sahibi kümeli bootstrap, 2000 tekrar, 684 ev sahibi"
+referans_rmse_log,0.4934152937307583,0.45621531924026193,0.5316022070540954,"ev sahibi kümeli bootstrap, 2000 tekrar, 684 ev sahibi"
+goreli_kazanc,0.2127993277444301,0.17044899696490484,0.2524011127354124,"ev sahibi kümeli bootstrap, 2000 tekrar, 684 ev sahibi"

@@ -1,0 +1,8 @@
+﻿Şart,Bu veri setinde
+En az 5.000 satır,"16.465 satır (fiyatı olan, kısa süreli konaklama ilanları)"
+En az 10 özellik,49 aday özellik
+Sayısal + kategorik,"41 sayısal, 8 kategorik/ikili"
+Hedef değişken,"liste_fiyati: kısa süreli konaklamada indirim öncesi gecelik fiyat (TL), regresyon"
+Eksik değer (eğitim),"14 özellikte eksik; en yüksek: review_scores_rating %22,3, reviews_per_month %22,3, review_scores_cleanliness %22,3"
+Aykırı değer (eğitim),"IQR sınırları dışındaki fiyat oranı %7,0; medyan 4.700 TL, en yüksek 500.000 TL"
+Kaynak,"Inside Airbnb, İstanbul, 25 Eylül 2026 (CC BY 4.0)"

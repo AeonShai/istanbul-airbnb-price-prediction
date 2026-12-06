@@ -1,0 +1,34 @@
+{
+  "ridge": {
+    "ayarlar": {
+      "alpha": 1
+    },
+    "denenen": 9
+  },
+  "knn": {
+    "ayarlar": {
+      "n_neighbors": 40,
+      "weights": "distance"
+    },
+    "denenen": 12
+  },
+  "random_forest": {
+    "ayarlar": {
+      "min_samples_leaf": 2,
+      "max_features": 0.33,
+      "max_depth": 40
+    },
+    "denenen": 8
+  },
+  "lightgbm": {
+    "ayarlar": {
+      "reg_lambda": 1,
+      "num_leaves": 31,
+      "n_estimators": 1000,
+      "min_child_samples": 40,
+      "learning_rate": 0.02,
+      "colsample_bytree": 1.0
+    },
+    "denenen": 15
+  }
+}

@@ -1,0 +1,5 @@
+﻿kural,satir
+ev sahibi ilan sayısı = tür bazında toplam,263
+liste fiyatı >= gösterilen fiyat (%1 pay),33
+"beds: in_range(0, 50)",2
+"bath_count: in_range(0, 20)",1

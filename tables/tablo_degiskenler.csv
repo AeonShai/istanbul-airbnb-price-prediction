@@ -1,0 +1,126 @@
+﻿sutun,varlik,rol,tur,kaynak,not,sozlukte_var,sozluk_aciklamasi,egitimde_eksik_yuzde
+id,İlan,anahtar,kimlik,,ilan kimliği; eğitim/test listesinde kullanılır,True,Airbnb's unique identifier for the listing,0.0
+listing_url,İlan,kimlik,metin,,,True,,
+scrape_id,Kazıma,meta,kimlik,,tek değerli,True,"Inside Airbnb ""Scrape"" this was part of",
+last_scraped,Kazıma,meta,tarih,,,True,"UTC. The date and time this listing was ""scraped"".",
+source,Kazıma,meta,kategorik,,tek değerli,True,"One of ""neighbourhood search"" or ""previous scrape"". ""neighbourhood search"" means that the listing was found by searching the city, while ""previous scrape"" means that the listing was seen in another scrape performed in the last 65 days, and the listing was confirmed to be still available on the Airbnb site.",
+name,İlan,metin,metin,,ilan başlığı; şimdilik modele girmiyor,True,Name of the listing,0.0
+description,İlan,metin,metin,,ilan açıklaması; şimdilik modele girmiyor,True,Detailed description of the listing,0.0
+neighborhood_overview,Konum,bos,metin,,bu sürümde tamamen boş,True,Host's description of the neighbourhood,
+picture_url,İlan,kimlik,metin,,,True,URL to the Airbnb hosted regular sized image for the listing,
+host_id,Ev sahibi,grup,kimlik,,eğitim/test bölmesi bu anahtarla yapılır,True,Airbnb's unique identifier for the host/user,0.0
+host_url,Ev sahibi,kimlik,metin,,,True,The Airbnb page for the host,
+host_profile_id,Ev sahibi,kimlik,kimlik,,,False,,
+host_profile_url,Ev sahibi,kimlik,metin,,,False,,
+host_name,Ev sahibi,kimlik,metin,,kişisel bilgi,True,Name of the host. Usually just the first name(s).,
+host_since,Ev sahibi,bos,tarih,,bu sürümde tamamen boş; yerine hosts_time_as_* geldi,True,The date the host/user was created. For hosts that are Airbnb guests this could be the date they registered as a guest.,
+hosts_time_as_user_years,Ev sahibi,kaynak,sayisal,,user_tenure_months için,False,,
+hosts_time_as_user_months,Ev sahibi,kaynak,sayisal,,user_tenure_months için,False,,
+hosts_time_as_host_years,Ev sahibi,kaynak,sayisal,,host_tenure_months için,False,,
+hosts_time_as_host_months,Ev sahibi,kaynak,sayisal,,host_tenure_months için,False,,
+host_location,Ev sahibi,metin,metin,,,True,The host's self reported location,33.0
+host_about,Ev sahibi,metin,metin,,,True,Description about the host,54.7
+host_response_time,Ev sahibi,bos,kategorik,,bu sürümde tamamen boş,True,,
+host_response_rate,Ev sahibi,bos,sayisal,,bu sürümde tamamen boş,True,,
+host_acceptance_rate,Ev sahibi,bos,sayisal,,bu sürümde tamamen boş,True,That rate at which a host accepts booking requests.,
+host_is_superhost,Ev sahibi,ozellik,ikili,,,True,,0.0
+host_thumbnail_url,Ev sahibi,kimlik,metin,,ayrıca tamamen boş,True,,
+host_picture_url,Ev sahibi,kimlik,metin,,,True,,
+host_neighbourhood,Ev sahibi,bos,kategorik,,bu sürümde tamamen boş,True,,
+host_listings_count,Ev sahibi,ozellik,sayisal,,Airbnb'nin hesabı; yöntemi bilinmiyor,True,The number of listings the host has (per Airbnb unknown calculations),0.0
+host_total_listings_count,Ev sahibi,bos,sayisal,,bu sürümde tamamen boş,True,The number of listings the host has (per Airbnb unknown calculations),
+host_verifications,Ev sahibi,bos,liste,,bu sürümde tamamen boş,True,,
+host_has_profile_pic,Ev sahibi,ozellik,ikili,,,True,,0.0
+host_identity_verified,Ev sahibi,ozellik,ikili,,,True,,0.0
+neighbourhood,Konum,bos,kategorik,,bu sürümde tamamen boş,True,,
+neighbourhood_cleansed,Konum,ozellik,kategorik,,39 ilçe; koordinattan hesaplanmış,True,The neighbourhood as geocoded using the latitude and longitude against neighborhoods as defined by open or public digital shapefiles.,0.0
+neighbourhood_group_cleansed,Konum,bos,kategorik,,bu sürümde tamamen boş,True,The neighbourhood group as geocoded using the latitude and longitude against neighborhoods as defined by open or public digital shapefiles.,
+latitude,Konum,ozellik,sayisal,,Airbnb konumu 0-150 m kaydırıyor,True,Uses the World Geodetic System (WGS84) projection for latitude and longitude.,0.0
+longitude,Konum,ozellik,sayisal,,Airbnb konumu 0-150 m kaydırıyor,True,Uses the World Geodetic System (WGS84) projection for latitude and longitude.,0.0
+property_type,İlan,ozellik,kategorik,,,True,Self selected property type. Hotels and Bed and Breakfasts are described as such by their hosts in this field,0.0
+room_type,İlan,ozellik,kategorik,,,True,"[Entire home/apt|Private room|Shared room|Hotel]
+
+All homes are grouped into the following three room types:
+
+Entire place
+Private room
+Shared room
+Entire place
+Entire places are best if you're seeking a home away from home. With an entire place, you'll have the whole space to yourself. This usually includes a bedroom, a bathroom, a kitchen, and a separate, dedicated entrance. Hosts should note in the description if they'll be on the property or not (ex: ""Host occupies first floor of the home""), and provide further details on the listing.
+
+Private rooms
+Private rooms are great for when you prefer a little privacy, and still value a local connection. When you book a private room, you'll have your own private room for sleeping and may share some spaces with others. You might need to walk through indoor spaces that another host or guest may occupy to get to your room.
+
+Shared rooms
+Shared rooms are for when you don't mind sharing a space with others. When you book a shared room, you'll be sleeping in a space that is shared with others and share the entire space with other people. Shared rooms are popular among flexible travelers looking for new friends and budget-friendly stays.",0.0
+accommodates,İlan,ozellik,sayisal,,,True,The maximum capacity of the listing,0.0
+bathrooms,İlan,bos,sayisal,,bu sürümde tamamen boş; bathrooms_text kullanılıyor,True,The number of bathrooms in the listing,
+bathrooms_text,İlan,kaynak,metin,,bath_count ve bath_shared için,True,"The number of bathrooms in the listing. 
+On the Airbnb web-site, the bathrooms field has evolved from a number to a textual description. For older scrapes, bathrooms is used.",
+bedrooms,İlan,ozellik,sayisal,,,True,The number of bedrooms,0.0
+beds,İlan,ozellik,sayisal,,,True,The number of bed(s),0.9
+amenities,İlan,kaynak,liste,,amenities_list için,True,,
+price,İlan,baglam,sayisal,,"misafirin gördüğü, indirim sonrası gecelik fiyat; hedef değil",True,"daily price in local currency.
+NOTE: the $ sign is a technical artifact of the export, please ignore it",0.0
+price_quote_checkin_date,Fiyat teklifi,kaynak,tarih,,teklif_gece için,False,,
+price_quote_checkout_date,Fiyat teklifi,kaynak,tarih,,teklif_gece için,False,,
+price_quote_total_price,Fiyat teklifi,sizinti,sayisal,,price x teklif gecesi,False,,
+price_quote_price_per_night,Fiyat teklifi,sizinti,sayisal,,price ile birebir aynı,False,,
+price_quote_raw,Fiyat teklifi,sizinti,metin,,"fiyatı içeren JSON; teklif_aylik, liste_fiyati ve indirim_orani için okunur",False,,
+minimum_nights,Takvim,ozellik,sayisal,,,True,minimum number of night stay for the listing (calendar rules may be different),0.0
+maximum_nights,Takvim,ozellik,sayisal,,,True,maximum number of night stay for the listing (calendar rules may be different),0.0
+minimum_minimum_nights,Takvim,ozellik,sayisal,,,True,the smallest minimum_night value from the calender (looking 365 nights in the future),0.0
+maximum_minimum_nights,Takvim,ozellik,sayisal,,,True,the largest minimum_night value from the calender (looking 365 nights in the future),0.0
+minimum_maximum_nights,Takvim,ozellik,sayisal,,,True,the smallest maximum_night value from the calender (looking 365 nights in the future),0.0
+maximum_maximum_nights,Takvim,ozellik,sayisal,,,True,the largest maximum_night value from the calender (looking 365 nights in the future),0.0
+minimum_nights_avg_ntm,Takvim,ozellik,sayisal,,,True,the average minimum_night value from the calender (looking 365 nights in the future),0.0
+maximum_nights_avg_ntm,Takvim,ozellik,sayisal,,,True,the average maximum_night value from the calender (looking 365 nights in the future),0.0
+calendar_updated,Takvim,bos,metin,,bu sürümde tamamen boş,True,,
+has_availability,Takvim,bos,ikili,,"kapsamdaki ilanların %99,98'inde 't', 3 ilanda boş; bilgi taşımıyor",True,[t=true; f=false],
+availability_30,Takvim,ozellik,sayisal,,Airbnb dolu geceyle kapalı geceyi ayırmıyor,True,avaliability_x. The availability of the listing x days in the future as determined by the calendar. Note a listing may not be available because it has been booked by a guest or blocked by the host.,0.0
+availability_60,Takvim,ozellik,sayisal,,Airbnb dolu geceyle kapalı geceyi ayırmıyor,True,avaliability_x. The availability of the listing x days in the future as determined by the calendar. Note a listing may not be available because it has been booked by a guest or blocked by the host.,0.0
+availability_90,Takvim,ozellik,sayisal,,Airbnb dolu geceyle kapalı geceyi ayırmıyor,True,avaliability_x. The availability of the listing x days in the future as determined by the calendar. Note a listing may not be available because it has been booked by a guest or blocked by the host.,0.0
+availability_365,Takvim,ozellik,sayisal,,Airbnb dolu geceyle kapalı geceyi ayırmıyor,True,avaliability_x. The availability of the listing x days in the future as determined by the calendar. Note a listing may not be available because it has been booked by a guest or blocked by the host.,0.0
+calendar_last_scraped,Kazıma,meta,tarih,,,True,,
+number_of_reviews,Yorumlar,ozellik,sayisal,,,True,The number of reviews the listing has,0.0
+number_of_reviews_ltm,Yorumlar,ozellik,sayisal,,son 12 ay,True,The number of reviews the listing has (in the last 12 months),0.0
+number_of_reviews_l30d,Yorumlar,ozellik,sayisal,,son 30 gün,True,The number of reviews the listing has (in the last 30 days),0.0
+availability_eoy,Takvim,ozellik,sayisal,,veri sözlüğünde yok,False,,0.0
+number_of_reviews_ly,Yorumlar,ozellik,sayisal,,veri sözlüğünde yok,False,,0.0
+estimated_occupancy_l365d,Inside Airbnb tahmini,ozellik,sayisal,,yorum sayısından tahmin (San Francisco modeli); veri sözlüğünde yok,False,,0.0
+estimated_revenue_l365d,Inside Airbnb tahmini,sizinti,sayisal,,price x estimated_occupancy_l365d,False,,
+first_review,Yorumlar,kaynak,tarih,,days_since_first_review için,True,The date of the first/oldest review,
+last_review,Yorumlar,kaynak,tarih,,days_since_last_review için,True,The date of the last/newest review,
+review_scores_rating,Yorumlar,ozellik,sayisal,,hiç yorumu olmayan ilanda boş,True,,22.3
+review_scores_accuracy,Yorumlar,ozellik,sayisal,,hiç yorumu olmayan ilanda boş,True,,22.3
+review_scores_cleanliness,Yorumlar,ozellik,sayisal,,hiç yorumu olmayan ilanda boş,True,,22.3
+review_scores_checkin,Yorumlar,ozellik,sayisal,,hiç yorumu olmayan ilanda boş,True,,22.3
+review_scores_communication,Yorumlar,ozellik,sayisal,,hiç yorumu olmayan ilanda boş,True,,22.3
+review_scores_location,Yorumlar,ozellik,sayisal,,hiç yorumu olmayan ilanda boş,True,,22.3
+review_scores_value,Yorumlar,ozellik,sayisal,,hiç yorumu olmayan ilanda boş,True,,22.3
+license,İlan,kaynak,metin,,license_type için,True,The licence/permit/registration number,
+instant_bookable,İlan,bos,ikili,,bu sürümde tamamen boş,True,[t=true; f=false]. Whether the guest can automatically book the listing without the host requiring to accept their booking request. An indicator of a commercial listing.,
+calculated_host_listings_count,Ev sahibi,ozellik,sayisal,,bu veri dökümünde sayılmış,True,"The number of listings the host has in the current scrape, in the city/region geography.",0.0
+calculated_host_listings_count_entire_homes,Ev sahibi,ozellik,sayisal,,bu veri dökümünde sayılmış,True,"The number of Entire home/apt listings the host has in the current scrape, in the city/region geography",0.0
+calculated_host_listings_count_private_rooms,Ev sahibi,ozellik,sayisal,,bu veri dökümünde sayılmış,True,"The number of Private room listings the host has in the current scrape, in the city/region geography",0.0
+calculated_host_listings_count_shared_rooms,Ev sahibi,ozellik,sayisal,,bu veri dökümünde sayılmış,True,"The number of Shared room listings the host has in the current scrape, in the city/region geography",0.0
+reviews_per_month,Yorumlar,ozellik,sayisal,,,True,"The average number of reviews per month the listing has over the lifetime of the listing.
+
+Psuedocoe/~SQL:
+
+IF scrape_date - first_review <= 30 THEN number_of_reviews
+ELSE number_of_reviews / ((scrape_date - first_review + 1) / (365/12))
+
+",22.3
+host_tenure_months,Ev sahibi,ozellik,sayisal,"hosts_time_as_host_years,hosts_time_as_host_months",yıl x 12 + ay,False,,0.0
+user_tenure_months,Ev sahibi,ozellik,sayisal,"hosts_time_as_user_years,hosts_time_as_user_months",yıl x 12 + ay,False,,0.0
+days_since_first_review,Yorumlar,ozellik,sayisal,first_review,veri tarihine gün farkı,False,,22.3
+days_since_last_review,Yorumlar,ozellik,sayisal,last_review,veri tarihine gün farkı,False,,22.3
+bath_count,İlan,ozellik,sayisal,bathrooms_text,"metindeki sayı; half-bath = 0,5",False,,0.4
+bath_shared,İlan,ozellik,ikili,bathrooms_text,metinde shared geçiyor mu,False,,0.4
+amenities_list,İlan,ozellik,liste,amenities,özellik mühendisliği adımında açılacak,False,,0.0
+license_type,İlan,ozellik,kategorik,license,yok / muaf / gayrimenkul_degil / kayitli,False,,0.0
+teklif_gece,Fiyat teklifi,baglam,sayisal,"price_quote_checkin_date,price_quote_checkout_date",fiyatın kaç gecelik teklif üzerinden hesaplandığı,False,,0.0
+teklif_aylik,Fiyat teklifi,baglam,ikili,price_quote_raw,teklifte aylık fiyatlandırma uygulanmış mı,False,,0.0
+liste_fiyati,İlan,hedef,sayisal,"price_quote_raw,price_quote_checkin_date,price_quote_checkout_date",indirim öncesi gecelik fiyat (TL) = teklifteki ara toplam / gece sayısı,False,,0.0
+indirim_orani,Fiyat teklifi,baglam,sayisal,price_quote_raw,teklifteki indirim / ara toplam,False,,0.0

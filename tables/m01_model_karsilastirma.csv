@@ -1,0 +1,11 @@
+﻿deney,model,rmse_log,rmse_log_ss,mae_tl,mdape,r2_log,egitim_rmse_log,egitim_tanimi,sure_sn
+medyan,medyan,0.66554,0.01196,3570.2,0.40303,-0.01027,0.66546,egitilen_satirlar,0.02
+grup_medyani,grup_medyani,0.57214,0.02219,3098.0,0.30488,0.25348,0.55731,egitilen_satirlar,0.04
+ridge_varsayilan,ridge,0.48066,0.02445,2636.9,0.24809,0.47273,0.37168,egitilen_satirlar,5.14
+knn_varsayilan,knn,0.53387,0.01663,2911.5,0.28192,0.35006,0.01228,egitilen_satirlar,4.41
+random_forest_varsayilan,random_forest,0.4706,0.02149,2575.7,0.23124,0.49477,0.13884,egitilen_satirlar,13.63
+lightgbm_varsayilan,lightgbm,0.45206,0.02516,2481.2,0.21451,0.53356,0.19,egitilen_satirlar,36.43
+ridge_ayarli,ridge,0.48066,0.02445,2636.9,0.24809,0.47273,0.37168,egitilen_satirlar,4.58
+knn_ayarli,knn,0.5279,0.01314,2883.9,0.27694,0.36443,0.01228,egitilen_satirlar,4.15
+random_forest_ayarli,random_forest,0.4706,0.0215,2575.7,0.2312,0.49476,0.13884,egitilen_satirlar,11.18
+lightgbm_ayarli,lightgbm,0.45272,0.0245,2489.0,0.21488,0.53219,0.1867,egitilen_satirlar,36.34

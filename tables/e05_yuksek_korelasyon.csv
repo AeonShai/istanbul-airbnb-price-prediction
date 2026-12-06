@@ -1,0 +1,15 @@
+﻿ozellik_1,ozellik_2,spearman_rho
+minimum_nights,minimum_minimum_nights,1.0
+maximum_nights,maximum_maximum_nights,1.0
+number_of_reviews_ltm,estimated_occupancy_l365d,0.9964222350571686
+availability_90,availability_eoy,0.9929818349156565
+availability_60,availability_90,0.9776023976817597
+host_listings_count,calculated_host_listings_count,0.9709766484279471
+availability_60,availability_eoy,0.966370721476957
+minimum_maximum_nights,maximum_nights_avg_ntm,0.9575524533303343
+maximum_maximum_nights,maximum_nights_avg_ntm,0.9529064360612143
+maximum_nights,maximum_nights_avg_ntm,0.9529064360612143
+availability_30,availability_60,0.9525002112115213
+maximum_minimum_nights,minimum_nights_avg_ntm,0.9434569146637176
+availability_30,availability_90,0.914267732597687
+availability_30,availability_eoy,0.9025301209078103

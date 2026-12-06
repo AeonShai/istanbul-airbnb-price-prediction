@@ -1,0 +1,17 @@
+.venv/
+.venv-wsl/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.claude/
+data/processed/
+~$*
+data/raw/
+.araclar/
+kanit/
+report/kapak.json
+report/rapor.pdf
+report/rapor.docx
+report/sayfa_sayimi.json
+dist/
+sunum_gorselleri/
